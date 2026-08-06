@@ -79,7 +79,7 @@ fn run_direct_mode(args: Args) -> Result<()> {
 }
 
 fn run_interactive_mode() -> Result<()> {
-    println!("🚀 Welcome to makeqr - Interactive QR Code Generator!");
+    println!("Welcome to makeqr - Interactive QR Code Generator!");
     println!("----------------------------------------------------\n");
 
     loop {
@@ -103,7 +103,7 @@ fn run_interactive_mode() -> Result<()> {
         if should_generate {
             generate_and_display_qr(&config)?;
         } else {
-            println!("❌ Generation cancelled.\n");
+            println!("Generation cancelled.\n");
             continue;
         }
 
@@ -112,7 +112,7 @@ fn run_interactive_mode() -> Result<()> {
             .prompt()?;
 
         if !another {
-            println!("👋 Goodbye!");
+            println!("Goodbye!");
             break;
         }
         
@@ -151,10 +151,10 @@ fn generate_and_display_qr(config: &Config) -> Result<()> {
         .min_dimensions(min_width, min_width)
         .build();
 
-    print!("\n");
+    println!("{}");
     io::stdout().flush()?;
     println!("{}", qr_string);
-    println!("✅ QR Code generated for: {}", config.text);
+    println!("QR Code generated for: {}", config.text);
     println!("   Size: {:?}, Error Correction: {:?}", config.size, config.level);
     print!("\n");
     io::stdout().flush()?;
