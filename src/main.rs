@@ -151,7 +151,7 @@ fn generate_and_display_qr(config: &Config) -> Result<()> {
         .min_dimensions(min_width, min_width)
         .build();
 
-    println!("{}");
+    println!();
     io::stdout().flush()?;
     println!("{}", qr_string);
     println!("QR Code generated for: {}", config.text);
