@@ -16,7 +16,7 @@ First, make sure you have Rust and Cargo installed on your system. Then:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/makeqr.git
+git clone https://github.com/therealsylva/makeqr.git
 cd makeqr
 
 # Build the project
